@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base - Warm Cream Theme */
+    --background: 40 33% 98%;
+    --foreground: 20 14% 10%;
+
+    --card: 40 25% 96%;
+    --card-foreground: 20 14% 10%;
+
+    --popover: 40 33% 98%;
+    --popover-foreground: 20 14% 10%;
+
+    --primary: 42 45% 58%;
+    --primary-foreground: 20 14% 10%;
+
+    --secondary: 40 20% 94%;
+    --secondary-foreground: 20 14% 15%;
+
+    --muted: 40 15% 92%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 42 45% 58%;
+    --accent-foreground: 20 14% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 42 45% 58%;
+
+    --radius: 0.25rem;
+
+    /* Custom Enchant tokens */
+    --enchant-cream: 40 33% 98%;
+    --enchant-paper: 42 30% 96%;
+    --enchant-charcoal: 20 14% 10%;
+    --enchant-gold: 42 45% 58%;
+    --enchant-gold-muted: 42 30% 70%;
+    --enchant-gold-glow: 42 60% 75%;
+
+    /* Typography */
+    --font-display: 'Cormorant Garant', serif;
+    --font-body: 'Crimson Text', serif;
+
+    /* Shadows */
+    --shadow-soft: 0 4px 30px hsl(20 14% 10% / 0.04);
+    --shadow-book: 0 25px 50px -12px hsl(20 14% 10% / 0.08);
+    --shadow-page: 4px 0 15px hsl(20 14% 10% / 0.03);
+
+    /* Transitions */
+    --transition-elegant: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-page: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Mystical Theme */
+  .mystical {
+    --background: 30 10% 12%;
+    --foreground: 40 20% 92%;
+
+    --card: 30 10% 15%;
+    --card-foreground: 40 20% 92%;
+
+    --popover: 30 10% 12%;
+    --popover-foreground: 40 20% 92%;
+
+    --primary: 42 55% 55%;
+    --primary-foreground: 30 10% 10%;
+
+    --secondary: 30 8% 18%;
+    --secondary-foreground: 40 20% 90%;
+
+    --muted: 30 8% 20%;
+    --muted-foreground: 40 15% 60%;
+
+    --accent: 42 55% 55%;
+    --accent-foreground: 30 10% 10%;
+
+    --border: 30 8% 22%;
+    --input: 30 8% 22%;
+    --ring: 42 55% 55%;
+
+    --enchant-cream: 30 10% 12%;
+    --enchant-paper: 30 10% 14%;
+    --enchant-charcoal: 40 20% 92%;
+    --enchant-gold: 42 55% 55%;
+    --enchant-gold-muted: 42 40% 45%;
+    --enchant-gold-glow: 42 70% 60%;
+
+    --shadow-soft: 0 4px 30px hsl(42 55% 55% / 0.05);
+    --shadow-book: 0 25px 50px -12px hsl(0 0% 0% / 0.4);
+    --shadow-page: 4px 0 15px hsl(0 0% 0% / 0.15);
+  }
+
+  /* Dark Theme */
+  .dark {
+    --background: 20 14% 8%;
+    --foreground: 40 15% 90%;
+
+    --card: 20 12% 11%;
+    --card-foreground: 40 15% 90%;
+
+    --popover: 20 14% 8%;
+    --popover-foreground: 40 15% 90%;
+
+    --primary: 38 50% 50%;
+    --primary-foreground: 20 14% 8%;
+
+    --secondary: 20 10% 14%;
+    --secondary-foreground: 40 15% 88%;
+
+    --muted: 20 10% 16%;
+    --muted-foreground: 40 10% 55%;
+
+    --accent: 38 50% 50%;
+    --accent-foreground: 20 14% 8%;
+
+    --border: 20 10% 18%;
+    --input: 20 10% 18%;
+    --ring: 38 50% 50%;
+
+    --enchant-cream: 20 14% 8%;
+    --enchant-paper: 20 12% 10%;
+    --enchant-charcoal: 40 15% 90%;
+    --enchant-gold: 38 50% 50%;
+    --enchant-gold-muted: 38 35% 40%;
+    --enchant-gold-glow: 38 60% 55%;
+
+    --shadow-soft: 0 4px 30px hsl(38 50% 50% / 0.03);
+    --shadow-book: 0 25px 50px -12px hsl(0 0% 0% / 0.5);
+    --shadow-page: 4px 0 15px hsl(0 0% 0% / 0.2);
+  }
+
+  /* Ultra-Minimal Theme */
+  .minimal {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
+
+    --card: 0 0% 99%;
+    --card-foreground: 0 0% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+
+    --primary: 0 0% 8%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 97%;
+    --secondary-foreground: 0 0% 12%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 0 0% 8%;
+    --accent-foreground: 0 0% 100%;
+
+    --border: 0 0% 92%;
+    --input: 0 0% 92%;
+    --ring: 0 0% 8%;
+
+    --enchant-cream: 0 0% 100%;
+    --enchant-paper: 0 0% 99%;
+    --enchant-charcoal: 0 0% 8%;
+    --enchant-gold: 0 0% 30%;
+    --enchant-gold-muted: 0 0% 50%;
+    --enchant-gold-glow: 0 0% 40%;
+
+    --shadow-soft: none;
+    --shadow-book: none;
+    --shadow-page: none;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.8;
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+
+  ::selection {
+    background: hsl(var(--accent) / 0.2);
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer components {
+  .enchant-logo {
+    font-family: var(--font-display);
+    font-weight: 300;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+  }
+
+  .poem-title {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    letter-spacing: 0.05em;
+    line-height: 1.3;
+  }
+
+  .poem-body {
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 2.5vw, 1.125rem);
+    line-height: 2;
+    letter-spacing: 0.015em;
+  }
+
+  .gold-line {
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      hsl(var(--enchant-gold-muted)) 20%,
+      hsl(var(--enchant-gold)) 50%,
+      hsl(var(--enchant-gold-muted)) 80%,
+      transparent 100%
+    );
+  }
+
+  .paper-texture {
+    background-image: 
+      radial-gradient(ellipse at 20% 80%, hsl(var(--enchant-gold) / 0.02) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 20%, hsl(var(--enchant-gold) / 0.02) 0%, transparent 50%);
+  }
+
+  .page-shadow {
+    box-shadow: var(--shadow-page);
+  }
+
+  .book-shadow {
+    box-shadow: var(--shadow-book);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-fade-up {
+    animation: fadeUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .delay-100 { animation-delay: 100ms; }
+  .delay-200 { animation-delay: 200ms; }
+  .delay-300 { animation-delay: 300ms; }
+  .delay-400 { animation-delay: 400ms; }
+  .delay-500 { animation-delay: 500ms; }
+  .delay-600 { animation-delay: 600ms; }
+}
