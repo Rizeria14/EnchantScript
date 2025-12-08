@@ -455,5 +455,4 @@ It is a book about being human:
 hungry, haunted, hopeful, and still reaching
 for something softer in the dark.
 
-Welcome to Enchant.
-Read slowly.`;
+Welcome to Enchant.`;
